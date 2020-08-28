@@ -9,3 +9,9 @@ List of Ideas
 -nail+ old iron plate = shoulder patch
 
 -old bucket + old iron plate = buckethelmet
+
+-scissor + tape + stick = spear 2
+
+-bend branch + rope + tape = bow
+
+-
