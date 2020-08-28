@@ -14,4 +14,6 @@ List of Ideas
 
 -bend branch + rope + tape = bow
 
--
+-fire log + old car spring = machete
+
+-piece of old plastic can + scissor = plastic mask
