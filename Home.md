@@ -41,7 +41,7 @@ there will be animals, some for food if you're good enough and some is a big dan
 ----------------------------------------------------------------------------------------------------------------------
 Characters:
 The game exist only of 1 gamecharacter wich can be male or female with change on mesh.
-clothes can be changed in some manner to fit what player wants in colors and such.Character can also while playing attach stuff to their bodies to build up a character the way the player wants it to look. ability to carry a rugsack for carrying more than 4 items at a time. also would like to get in drivable veichles if possible.
+clothes can be changed in some manner to fit what player wants in colors and such.Character can also while playing attach stuff to their bodies to build up a character the way the player wants it to look. ability to carry a rugsack for carrying more than 2 items at a time(in hands). also would like to get in drivable veichles if possible.
 
 ----------------------------------------------------------------------------------------------------------------------
 
