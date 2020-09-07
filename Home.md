@@ -84,6 +84,13 @@ Some function of talk, and bring up players list, server info and a map of the w
 
 ----------------------------------------------------------------------------------------------------------------------
 Art Assets Needed : 
+
+Lots of pickups for both food,crafting equipment or weapons or other usefull stuff.
+enviromental props like stones, trees, bushes, buildings, props in the big picture
+
 Sound Assets Needed : 
-TODO
+
+Main Menu melodi (Made)
+
+Ambient sounds like wind, water, birds, animals, footsteps, 
 
